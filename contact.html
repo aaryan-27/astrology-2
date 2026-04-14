@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | The Cosmic Path</title>
+    <meta name="description" content="Get in touch with The Cosmic Path. Based in Shivpuri, Uttarakhand. Call or WhatsApp us to schedule your astrology consultation.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-header {
+            padding: 150px 0 60px;
+            text-align: center;
+        }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 50px;
+            padding-bottom: 80px;
+        }
+        .contact-details {
+            background: #fff;
+            padding: 40px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-subtle);
+        }
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--color-accent-light);
+            color: var(--color-accent);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+        .contact-text h4 {
+            margin-bottom: 5px;
+            color: var(--color-primary);
+            font-family: var(--font-sans);
+        }
+        .contact-text p, .contact-text a {
+            color: var(--color-text-muted);
+            font-size: 0.95rem;
+        }
+        .contact-text a:hover {
+            color: var(--color-accent);
+        }
+        .map-container {
+            width: 100%;
+            height: 300px;
+            background: #e0e5ec;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            margin-top: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-text-muted);
+            position: relative;
+        }
+        .map-iframe {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%; border: none;
+        }
+        @media (max-width: 992px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="The Cosmic Path Logo" style="height: 40px; width: auto;">
+                The <span>Cosmic</span> Path
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="blog.html">Insights</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="booking.html" class="btn btn-accent" style="padding: 10px 20px;">Book Consultation</a></li>
+            </ul>
+
+            <div class="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="contact-header">
+        <div class="container reveal">
+            <h1 class="section-title" style="margin-bottom: 10px;">Get in Touch</h1>
+            <p class="subtitle" style="margin-bottom: 0;">We are here to answer any questions you may have about our services, pricing, or the consultation process.</p>
+        </div>
+    </header>
+
+    <!-- Contact Content -->
+    <section class="container" style="padding-top: 20px;">
+        <div class="contact-grid">
+            
+            <!-- Details -->
+            <div class="contact-details reveal">
+                <h3 style="color: var(--color-primary); margin-bottom: 30px;">Contact Information</h3>
+                
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                    <div class="contact-text">
+                        <h4>Phone / WhatsApp</h4>
+                        <a href="tel:+919810330156">+91 9810330156</a><br>
+                        <span style="font-size: 0.85rem; color: #999;">(Available Mon-Sat: 10 AM - 6 PM IST)</span>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <div class="contact-text">
+                        <h4>Our Location</h4>
+                        <p>Shivpuri, Uttarakhand, India</p>
+                        <span style="font-size: 0.85rem; color: #999;">(Online Consultations Available Globally)</span>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fa-brands fa-youtube"></i></div>
+                    <div class="contact-text">
+                        <h4>YouTube Channel</h4>
+                        <a href="https://www.youtube.com/@ThecosmicPathofficial" target="_blank">@ThecosmicPathofficial</a>
+                    </div>
+                </div>
+
+                <div class="map-container">
+                    <!-- Google Maps Iframe pointing generally to Shivpuri, Uttarakhand -->
+                    <iframe class="map-iframe" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13778.026402446738!2d78.3846663246416!3d30.136894008137357!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390916ebd281cdbb%3A0xe67db5cf8c3dcb!2sShivpuri%2C%20Uttarakhand!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+
+            <!-- Form -->
+            <div class="contact-details reveal" style="background: var(--color-primary); color: #fff;">
+                <h3 style="color: #fff; margin-bottom: 20px;">Send a Message</h3>
+                <p style="color: rgba(255,255,255,0.7); margin-bottom: 30px;">Prefer to write to us? Leave a message below and we will reach out to you via WhatsApp or Email.</p>
+                
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label class="form-label" style="color: #fff;" for="contactName">Name</label>
+                        <input type="text" id="contactName" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" style="color: #fff;" for="contactPhone">Phone / WhatsApp</label>
+                        <input type="tel" id="contactPhone" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" style="color: #fff;" for="contactEmail">Email Address (Optional)</label>
+                        <input type="email" id="contactEmail" class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" style="color: #fff;" for="contactMessage">Message</label>
+                        <textarea id="contactMessage" class="form-control" required style="min-height: 100px;"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-accent" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <p style="color: rgba(255, 255, 255, 0.5); font-size: 0.9rem;">
+                &copy; <script>document.write(new Date().getFullYear())</script> The Cosmic Path. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/919810330156" class="floating-whatsapp" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+    <script>
+        // Simple distinct contact form handler
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = this.querySelector('button[type="submit"]');
+            const ogText = btn.textContent;
+            btn.textContent = 'Sending...';
+            btn.disabled = true;
+            setTimeout(() => {
+                alert('Message sent successfully. We will contact you soon.');
+                btn.textContent = ogText;
+                btn.disabled = false;
+                this.reset();
+            }, 1000);
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | The Cosmic Path</title>
+    <meta name="description" content="Explore our premium astrology services including Kundli Analysis, Career Guidance, Marriage Consultation, Numerology, and Vastu.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .services-header {
+            background: linear-gradient(135deg, var(--color-primary) 0%, #1a365d 100%);
+            color: #fff;
+            padding: 150px 0 80px;
+            text-align: center;
+        }
+        .services-header h1 {
+            color: #fff;
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+        }
+        .services-header p {
+            color: rgba(255,255,255,0.8);
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .service-detail-card {
+            display: flex;
+            background: #fff;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-subtle);
+            margin-bottom: 40px;
+            transition: var(--transition);
+            border: 1px solid #f0f0f0;
+        }
+        .service-detail-card:hover {
+            box-shadow: var(--shadow-hover);
+            transform: translateY(-5px);
+        }
+        .service-detail-icon {
+            flex: 0 0 200px;
+            background: var(--color-primary);
+            color: var(--color-accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+        }
+        .service-detail-content {
+            padding: 40px;
+            flex: 1;
+        }
+        .service-detail-content h3 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            color: var(--color-primary);
+        }
+        .service-detail-content ul {
+            list-style-type: none;
+            margin: 20px 0;
+        }
+        .service-detail-content ul li {
+            position: relative;
+            padding-left: 25px;
+            margin-bottom: 10px;
+            color: var(--color-text-muted);
+        }
+        .service-detail-content ul li::before {
+            content: '\f00c';
+            font-family: 'FontAwesome';
+            position: absolute;
+            left: 0;
+            top: 2px;
+            color: var(--color-accent);
+            font-size: 0.9rem;
+        }
+        @media (max-width: 768px) {
+            .service-detail-card {
+                flex-direction: column;
+            }
+            .service-detail-icon {
+                flex: 0 0 150px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="The Cosmic Path Logo" style="height: 40px; width: auto;">
+                The <span>Cosmic</span> Path
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="blog.html">Insights</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="booking.html" class="btn btn-accent" style="padding: 10px 20px;">Book Consultation</a></li>
+            </ul>
+
+            <div class="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="services-header reveal">
+        <div class="container">
+            <h1>Our Consultations</h1>
+            <p>Comprehensive astrological and spiritual services tailored to guide you through life's pivotal moments.</p>
+        </div>
+    </header>
+
+    <!-- Services List -->
+    <section class="container" style="padding-top: 60px;">
+        
+        <!-- Kundli Analysis -->
+        <div class="service-detail-card reveal">
+            <div class="service-detail-icon">
+                <i class="fa-solid fa-scroll"></i>
+            </div>
+            <div class="service-detail-content">
+                <h3>Kundli (Birth Chart) Analysis</h3>
+                <p>A comprehensive reading of your natal chart. Discover the karmic imprints, personality traits, and overarching themes of your life journey based on exact planetary alignments at your birth.</p>
+                <ul>
+                    <li>In-depth analysis of ascendant and moon signs.</li>
+                    <li>Identification of major strengths and challenges.</li>
+                    <li>Dasha (planetary period) breakdown for the upcoming 5 years.</li>
+                </ul>
+                <div style="display:flex; gap:10px;">
+                    <a href="service-kundli.html" class="btn btn-outline">Explore Details</a>
+                    <a href="booking.html" class="btn btn-primary">Book Now</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Career Guidance -->
+        <div class="service-detail-card reveal">
+            <div class="service-detail-icon">
+                <i class="fa-solid fa-briefcase"></i>
+            </div>
+            <div class="service-detail-content">
+                <h3>Career & Financial Guidance</h3>
+                <p>Feeling stuck in your profession? This consultation focuses on the 10th house, 2nd house, and 11th house of your chart to decode your optimal career path, wealth accumulation prospects, and timings for shifts.</p>
+                <ul>
+                    <li>Favorable industries and roles for your chart.</li>
+                    <li>Timing for job changes, promotions, or starting a business.</li>
+                    <li>Remedies for career obstacles and financial blockages.</li>
+                </ul>
+                <div style="display:flex; gap:10px;">
+                    <a href="service-career.html" class="btn btn-outline">Explore Details</a>
+                    <a href="booking.html" class="btn btn-primary">Book Now</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Marriage & Relationships -->
+        <div class="service-detail-card reveal">
+            <div class="service-detail-icon">
+                <i class="fa-solid fa-heart"></i>
+            </div>
+            <div class="service-detail-content">
+                <h3>Marriage & Relationship Consultation</h3>
+                <p>Analyze the 7th house and Venus to understand your relationship dynamics. Whether you are seeking a partner, facing relationship hurdles, or wanting a synastry (match-making) report, we provide profound clarity.</p>
+                <ul>
+                    <li>Kundli matching (Ashtakoot Guna Milan) & deeper chart synastry.</li>
+                    <li>Timing for marriage and defining potential partner traits.</li>
+                    <li>Guidance for navigating marital discord.</li>
+                </ul>
+                <div style="display:flex; gap:10px;">
+                    <a href="service-marriage.html" class="btn btn-outline">Explore Details</a>
+                    <a href="booking.html" class="btn btn-primary">Book Now</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Numerology -->
+        <div class="service-detail-card reveal">
+            <div class="service-detail-icon">
+                <i class="fa-solid fa-hashtag"></i>
+            </div>
+            <div class="service-detail-content">
+                <h3>Numerology</h3>
+                <p>Numbers carry profound vibrational frequencies. We analyze your Life Path, Destiny, and Soul Urge numbers to align your name, business name, and crucial life decisions with favorable numerical vibrations.</p>
+                <ul>
+                    <li>Name correction for personal and business success.</li>
+                    <li>Favorable dates, colors, and stones based on numbers.</li>
+                    <li>Yearly numerological forecast.</li>
+                </ul>
+                <div style="display:flex; gap:10px;">
+                    <a href="service-numerology.html" class="btn btn-outline">Explore Details</a>
+                    <a href="booking.html" class="btn btn-primary">Book Now</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Vastu Consultation -->
+        <div class="service-detail-card reveal">
+            <div class="service-detail-icon">
+                <i class="fa-solid fa-house-chimney"></i>
+            </div>
+            <div class="service-detail-content">
+                <h3>Vastu Consultation</h3>
+                <p>Harmonize your living and working spaces with the laws of nature. A properly aligned home or office attracts prosperity, health, and peace of mind.</p>
+                <ul>
+                    <li>Floor plan analysis for residential and commercial spaces.</li>
+                    <li>Non-destructive Vastu remedies (using colors, mirrors, plants).</li>
+                    <li>Energy balancing for specific zones (wealth, health, relationships).</li>
+                </ul>
+                <div style="display:flex; gap:10px;">
+                    <a href="service-vastu.html" class="btn btn-outline">Explore Details</a>
+                    <a href="booking.html" class="btn btn-primary">Book Now</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Remedies & Solutions -->
+        <div class="service-detail-card reveal">
+            <div class="service-detail-icon">
+                <i class="fa-solid fa-om"></i>
+            </div>
+            <div class="service-detail-content">
+                <h3>Remedies & Solutions</h3>
+                <p>Astrology identifies the problem; remedies provide the cure. We offer practical, authentic Vedic remedies to pacify malefic planets and strengthen benefic ones without complex or expensive rituals.</p>
+                <ul>
+                    <li>Gemstone recommendations based on precise calculations.</li>
+                    <li>Mantra chanting and straightforward behavioral remedies.</li>
+                    <li>Charity (Daan) guidelines specific to your chart.</li>
+                </ul>
+                <div style="display:flex; gap:10px;">
+                    <a href="service-remedies.html" class="btn btn-outline">Explore Details</a>
+                    <a href="booking.html" class="btn btn-primary">Book Now</a>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>The <span>Cosmic</span> Path</h2>
+                    <p>Elevating lives through authentic astrological guidance. Based in Shivpuri, Uttarakhand, serving clients globally.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="blog.html">Insights</a></li>
+                        <li><a href="contact.html">Contact Form</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="tel:+919810330156"><i class="fa-solid fa-phone"></i> +91 9810330156</a></li>
+                        <li><a href="https://wa.me/919810330156" target="_blank"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></li>
+                        <li><a href="https://www.youtube.com/@ThecosmicPathofficial" target="_blank"><i class="fa-brands fa-youtube"></i> YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; <script>document.write(new Date().getFullYear())</script> The Cosmic Path. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/919810330156" class="floating-whatsapp" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

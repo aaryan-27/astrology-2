@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Consultation | The Cosmic Path</title>
+    <meta name="description" content="Book an astrology consultation with The Cosmic Path. Fill the lead form or contact us on WhatsApp directly.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .booking-section {
+            padding: 120px 0 80px;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e0e5ec 100%);
+            min-height: calc(100vh - 300px);
+            display: flex;
+            align-items: center;
+        }
+        .booking-card {
+            background: #fff;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-hover);
+            overflow: hidden;
+            display: flex;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .booking-info {
+            flex: 1;
+            background: var(--color-primary);
+            color: #fff;
+            padding: 50px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .booking-form-box {
+            flex: 1.5;
+            padding: 50px;
+        }
+        .scarcity-alert {
+            background-color: rgba(212, 175, 55, 0.2);
+            color: var(--color-accent);
+            padding: 10px 15px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        @media (max-width: 768px) {
+            .booking-card {
+                flex-direction: column;
+            }
+            .booking-info, .booking-form-box {
+                padding: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="The Cosmic Path Logo" style="height: 40px; width: auto;">
+                The <span>Cosmic</span> Path
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="blog.html">Insights</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="booking.html" class="btn btn-accent" style="padding: 10px 20px;">Book Consultation</a></li>
+            </ul>
+
+            <div class="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Booking Section -->
+    <section class="booking-section pt-0">
+        <div class="container">
+            <div class="booking-card reveal">
+                
+                <!-- Info Side -->
+                <div class="booking-info">
+                    <h2 style="color: #fff; margin-bottom: 20px; font-size: 2.2rem;">Start Your Journey Today</h2>
+                    <p style="color: rgba(255,255,255,0.8); margin-bottom: 30px;">Clarity is just a conversation away. Provide your details or directly WhatsApp us to schedule your comprehensive astrological consultation.</p>
+                    
+                    <div class="scarcity-alert">
+                        <i class="fa-solid fa-clock"></i> Limited slots available per day to ensure deep, focused readings.
+                    </div>
+
+                    <div style="margin-top: 20px;">
+                        <h4 style="color: var(--color-accent); margin-bottom: 10px;">Direct Contact</h4>
+                        <p style="margin-bottom: 15px;"><i class="fa-solid fa-phone"></i> +91 9810330156</p>
+                        <a href="https://wa.me/919810330156" target="_blank" class="btn btn-accent" style="width: 100%;"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us Now</a>
+                    </div>
+                </div>
+
+                <!-- Form Side -->
+                <div class="booking-form-box">
+                    <h3 style="margin-bottom: 10px; color: var(--color-primary);">Request an Appointment</h3>
+                    <p style="color: var(--color-text-muted); margin-bottom: 30px;">Fill out the form below and our team will get back to you with available time slots.</p>
+                    
+                    <form id="bookingForm">
+                        <div class="form-group">
+                            <label class="form-label" for="name">Full Name</label>
+                            <input type="text" id="name" class="form-control" required placeholder="John/Jane Doe">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="phone">Phone Number (WhatsApp preferred)</label>
+                            <input type="tel" id="phone" class="form-control" required placeholder="+91 XXXXXXXXXX">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="service">Interested Service</label>
+                            <select id="service" class="form-control" required>
+                                <option value="" disabled selected>Select a Service</option>
+                                <option value="Kundli">Kundli Analysis</option>
+                                <option value="Career">Career Guidance</option>
+                                <option value="Marriage">Marriage & Relationship</option>
+                                <option value="Numerology">Numerology</option>
+                                <option value="Vastu">Vastu Consultation</option>
+                                <option value="Other">Other Query</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="query">Brief description of your query</label>
+                            <textarea id="query" class="form-control" placeholder="E.g., I want to discuss a potential career switch..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Request</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center" style="text-align: center;">
+            <p style="color: rgba(255, 255, 255, 0.5); font-size: 0.9rem;">
+                &copy; <script>document.write(new Date().getFullYear())</script> The Cosmic Path. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/919810330156" class="floating-whatsapp" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

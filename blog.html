@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insights & Astrology Blog | The Cosmic Path</title>
+    <meta name="description" content="Read the latest insights and astrology articles from The Cosmic Path. Weekly zodiac predictions and spiritual guidance.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .blog-header {
+            padding: 150px 0 60px;
+            text-align: center;
+        }
+        .article-card {
+            background: #fff;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-subtle);
+            transition: var(--transition);
+        }
+        .article-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+        }
+        .article-img {
+            width: 100%;
+            height: 220px;
+            background-color: var(--color-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-accent-light);
+            font-size: 4rem;
+        }
+        .article-content {
+            padding: 25px;
+        }
+        .article-meta {
+            font-size: 0.85rem;
+            color: var(--color-accent);
+            font-weight: 600;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .article-title {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: var(--color-primary);
+            line-height: 1.4;
+        }
+        .article-excerpt {
+            color: var(--color-text-muted);
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+        }
+        .read-more {
+            color: var(--color-primary);
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .read-more:hover {
+            color: var(--color-accent);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="The Cosmic Path Logo" style="height: 40px; width: auto;">
+                The <span>Cosmic</span> Path
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="blog.html" class="active">Insights</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="booking.html" class="btn btn-accent" style="padding: 10px 20px;">Book Consultation</a></li>
+            </ul>
+
+            <div class="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="blog-header">
+        <div class="container reveal">
+            <h1 class="section-title" style="margin-bottom: 10px;">Cosmic Insights</h1>
+            <p class="subtitle" style="margin-bottom: 0;">Weekly predictions, celestial events, and spiritual wisdom.</p>
+        </div>
+    </header>
+
+    <!-- Blog Grid -->
+    <section class="container" style="padding-top: 40px; padding-bottom: 80px;">
+        <div class="grid-3">
+            
+            <article class="article-card reveal">
+                <div class="article-img">
+                    <i class="fa-solid fa-eclipse"></i>
+                </div>
+                <div class="article-content">
+                    <div class="article-meta">Astrology Insights</div>
+                    <h2 class="article-title">Understanding the Impact of the Upcoming Solar Eclipse</h2>
+                    <p class="article-excerpt">Eclipses are powerful catalysts for change. Discover how the next solar eclipse will affect your sun and moon signs, and what remedies you can perform.</p>
+                    <a href="blog-eclipse.html" class="read-more">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <article class="article-card reveal">
+                <div class="article-img">
+                    <i class="fa-solid fa-briefcase"></i>
+                </div>
+                <div class="article-content">
+                    <div class="article-meta">Career Growth</div>
+                    <h2 class="article-title">Saturn Return: A Period of Hardship or Ultimate Growth?</h2>
+                    <p class="article-excerpt">Often feared, the Saturn return is simply a wake-up call to align with your true purpose. Learn how to navigate your late twenties and late fifties.</p>
+                    <a href="blog-saturn.html" class="read-more">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <article class="article-card reveal">
+                <div class="article-img">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+                <div class="article-content">
+                    <div class="article-meta">Relationships</div>
+                    <h2 class="article-title">Venus in Retrograde: What it Means for Your Love Life</h2>
+                    <p class="article-excerpt">When the planet of love moves backward, past relationships often resurface. Here is a guide on what to do (and what not to do) during this period.</p>
+                    <a href="blog-venus.html" class="read-more">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <article class="article-card reveal">
+                <div class="article-img">
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="article-content">
+                    <div class="article-meta">Weekly Horoscope</div>
+                    <h2 class="article-title">Weekly Zodiac Predictions: April 14 - April 20</h2>
+                    <p class="article-excerpt">A look into the energetic weather for the week ahead. Find out what the cosmos have in store for Aries, Taurus, Gemini, and the rest of the zodiac.</p>
+                    <a href="blog-weekly.html" class="read-more">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <article class="article-card reveal">
+                <div class="article-img">
+                    <i class="fa-solid fa-house-chimney"></i>
+                </div>
+                <div class="article-content">
+                    <div class="article-meta">Vastu Shastra</div>
+                    <h2 class="article-title">5 Simple Vastu Tips for Attracting Wealth and Prosperity</h2>
+                    <p class="article-excerpt">You don't need to reconstruct your home. Subtly shifting energy in the North and East zones can make a significant difference in your financial flow.</p>
+                    <a href="blog-vastu.html" class="read-more">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <article class="article-card reveal">
+                <div class="article-img">
+                    <i class="fa-solid fa-gem"></i>
+                </div>
+                <div class="article-content">
+                    <div class="article-meta">Remedies</div>
+                    <h2 class="article-title">Demystifying Gemstones: Do They Really Work?</h2>
+                    <p class="article-excerpt">Gemstones act as color filters for planetary rays. We explore the science and tradition behind prescribing specific stones for chart weaknesses.</p>
+                    <a href="blog-gemstones.html" class="read-more">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>The <span>Cosmic</span> Path</h2>
+                    <p>Elevating lives through authentic astrological guidance. Based in Shivpuri, Uttarakhand, serving clients globally.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="blog.html">Insights</a></li>
+                        <li><a href="contact.html">Contact Form</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="tel:+919810330156"><i class="fa-solid fa-phone"></i> +91 9810330156</a></li>
+                        <li><a href="https://wa.me/919810330156" target="_blank"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></li>
+                        <li><a href="https://www.youtube.com/@ThecosmicPathofficial" target="_blank"><i class="fa-brands fa-youtube"></i> YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; <script>document.write(new Date().getFullYear())</script> The Cosmic Path. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/919810330156" class="floating-whatsapp" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
